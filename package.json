@@ -1,0 +1,32 @@
+{
+  "name": "library",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.cjs",
+    "start:commonjs": "node app.cjs",
+    "start:esm": "node index.js",
+    "dev": "nodemon index.js",
+    "xian-start": "node index.js",
+    "xian": "nodemon index.js",
+    "migrate": "node migrate.js",
+    "create:model": "node create.js model",
+    "create:controller": "node create.js controller",
+    "test:db": "node test-db-connection.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-flash": "^0.1.1",
+    "datatables.net": "^2.3.4",
+    "datatables.net-buttons": "^3.2.5",
+    "datatables.net-dt": "^2.3.4",
+    "datatables.net-responsive": "^3.0.7",
+    "express": "^4.19.2",
+    "express-session": "^1.17.3",
+    "hbs": "^4.2.0",
+    "inquirer": "^9.2.15",
+    "mysql2": "^3.9.2",
+    "sequelize": "^6.37.3"
+  }
+}
